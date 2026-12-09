@@ -16,9 +16,9 @@
 | **7.0** | **NagaAmping** | Public Health Service Schedules & Locations, Medical Mission & Vaccination Notifications |
 
 ## Team Members
-* **Calao, John Christian** — Product Owner (PO)
-* **Delica, Jedrek Niño** — Business Analyst (BA)
-* **Melloria, John Loyd** — Scrum Master (SM)
+* **John Chardy Q. Crayo** — Product Owner (PO)
+* **Jedrek Niño B. Delica** — Business Analyst (BA)
+* **John Loyd D. Hernaez** — Scrum Master (SM)
 
 ## Project Management
 Track our Agile backlog, sprint progress, and Definition of Ready (DoR) on our [GitHub Project Board](https://github.com/users/akamar0/projects/2).
